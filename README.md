@@ -5,6 +5,8 @@
 
 API-контракт упрощенного сервиса бронирования встреч по мотивам Cal.com.
 
+**Опубликованное приложение:** https://call-booking-4t4v.onrender.com
+
 - Доменная модель и сценарии: [`docs/domain.md`](docs/domain.md)
 - Проверка покрытия сценариев: [`docs/api-coverage.md`](docs/api-coverage.md)
 - Задача агенту-разработчику: [`docs/agent-task.md`](docs/agent-task.md)
