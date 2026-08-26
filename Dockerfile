@@ -13,7 +13,7 @@ COPY frontend/package.json frontend/package-lock.json ./frontend/
 RUN npm ci --prefix frontend
 COPY frontend ./frontend
 COPY --from=contract /app/tsp-output ./tsp-output
-RUN npm run frontend:build
+RUN npm --prefix frontend run build
 
 FROM node:24-alpine AS backend-build
 WORKDIR /app/backend
